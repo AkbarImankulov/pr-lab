@@ -1,0 +1,6 @@
+# Все файлы проверяет владелец репозитория
+* @AkbarImankulov
+# Рецепты проверяет автор книги рецептов
+/recipes/ @AkbarImankulov
+# Документацию - оба участника
+*.md @AkbarImankulov @imankulovakbar4-alt
